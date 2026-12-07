@@ -19,6 +19,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[l10n_mx_edi_address_issued](l10n_mx_edi_address_issued/) | 20.0.1.0.0 |  | Make the issued address (LugarExpedicion) follow the branch on CFDI invoices, credit notes and payment complements, matching DomicilioFiscalReceptor for foreign customers
 [l10n_mx_edi_cfdi_payment_followup](l10n_mx_edi_cfdi_payment_followup/) | 20.0.1.0.0 |  | Track and validate CFDI payment complements for PPD invoices
 [l10n_mx_edi_decimal_fix](l10n_mx_edi_decimal_fix/) | 20.0.1.0.0 |  | Fix EDI Documents when decimal precision of currency is greater than 2
 [l10n_mx_edi_sale_cfdi_to_public_manual](l10n_mx_edi_sale_cfdi_to_public_manual/) | 20.0.1.0.0 |  | Keep the 'CFDI to Public' checkbox of sale orders unchecked unless the user sets it
